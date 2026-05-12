@@ -1,3 +1,7 @@
+---
+const page = "Yulanto - about ";
+---
+
 <!doctype html>
 <html lang="en">
     <head>
@@ -6,9 +10,16 @@
         <link rel="icon" href="/favicon.ico" />
         <meta name="viewport" content="width=device-width" />
         <meta name="generator" content={Astro.generator} />
-        <title>Astro</title>
+        <title>{page}</title>
     </head>
     <body>
         <h1>Blog page</h1>
+        <h1>{page}</h1>
+        <ul>
+            <li><a href="/">Home</a></li>
+            <li><a href="/about">About</a></li>
+            <li><a href="/blog/">blog</a></li>
+            <li><a href="/posts/post-1">blog</a></li>
+        </ul>
     </body>
 </html>
