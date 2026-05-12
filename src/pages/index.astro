@@ -1,5 +1,9 @@
 ---
 const page = "Yulanto - Home ";
+const black='black'
+const white ='white'
+const green='green';
+const blue='blue';
 ---
 
 <html lang="en">
@@ -10,6 +14,12 @@ const page = "Yulanto - Home ";
 		<meta name="viewport" content="width=device-width" />
 		<meta name="generator" content={Astro.generator} />
 		<title>Astro</title>
+		<style define:vars={{black,white,green,blue}}>
+			body{
+				background-color: var(--black);
+				color:var(--green)
+			}
+		</style>
 	</head>
 	<body>
 		<ul>
@@ -22,5 +32,16 @@ const page = "Yulanto - Home ";
 		<h1>Ezhil</h1>
 		<p>Dynamic page name</p>
 		<h1>{page}</h1>
+		<div>
+			<input type="text" name="fname" id="fname" />
+			<button type="button" onclick="onsubmits(event)">click!</button>
+		</div>
+		<script>
+			function onsubmits(e) {
+				e.preventDefault();
+				let fname = document.getElementById("fname");
+				console.log(fname);
+			}
+		</script>
 	</body>
 </html>
